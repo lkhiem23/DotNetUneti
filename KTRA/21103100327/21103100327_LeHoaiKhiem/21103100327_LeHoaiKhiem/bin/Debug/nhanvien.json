@@ -1,0 +1,68 @@
+[
+  {
+    "MaNV": "HA01",
+    "HoTen": "Lê Hoài Khiêm",
+    "NamSinh": "2003-12-06T19:54:48",
+    "GioiTinh": "Nam",
+    "BoPhan": "Thông Tin",
+    "ChucVu": "Nhân Viên",
+    "HopDong": "3 năm",
+    "DiaChi": "Thái Nguyên",
+    "Anh": "E:\\Ảnh\\LR XG\\z5743274702881_54f3c604f4999f842382e8e95a59f470.jpg"
+  },
+  {
+    "MaNV": "GD01",
+    "HoTen": "Nguyễn Văn A",
+    "NamSinh": "1984-07-18T19:56:13",
+    "GioiTinh": "Nam",
+    "BoPhan": "Thông Tin",
+    "ChucVu": "Trưởng Phòng",
+    "HopDong": "5 năm",
+    "DiaChi": "Hải Phòng",
+    "Anh": "E:\\Ảnh\\LR XG\\z5743274242770_95b42f77cb296969993b4453903f1ffe.jpg"
+  },
+  {
+    "MaNV": "GK23",
+    "HoTen": "Nguyễn Văn C",
+    "NamSinh": "2005-02-22T19:58:07",
+    "GioiTinh": "Nam",
+    "BoPhan": "Marketing",
+    "ChucVu": "Nhân Viên",
+    "HopDong": "3 tháng",
+    "DiaChi": "Hà Nội",
+    "Anh": "E:\\Ảnh\\LR XG\\z5743274450823_5ae8bd71a1041f8e70c159109d4cc64b.jpg"
+  },
+  {
+    "MaNV": "HA12",
+    "HoTen": "Nguyễn Thị C",
+    "NamSinh": "2001-02-27T19:59:50",
+    "GioiTinh": "Nữ",
+    "BoPhan": "Nhân Sự",
+    "ChucVu": "Nhân Viên",
+    "HopDong": "2 năm",
+    "DiaChi": "Nghệ An",
+    "Anh": "E:\\Ảnh\\LR XG\\z5743274618270_8e5a5af851195bbd3463f5bba34a2951.jpg"
+  },
+  {
+    "MaNV": "MK32",
+    "HoTen": "Lê Đức K",
+    "NamSinh": "1999-02-17T20:19:30",
+    "GioiTinh": "Nam",
+    "BoPhan": "Sale",
+    "ChucVu": "Nhân Viên",
+    "HopDong": "9 tháng",
+    "DiaChi": "Quảng Ninh",
+    "Anh": "E:\\Ảnh\\LR XG\\z5743274645707_dbd7c118f7f03263f3e356b221bc394b.jpg"
+  },
+  {
+    "MaNV": "HY11",
+    "HoTen": "Trần Quang Q",
+    "NamSinh": "1993-09-01T20:26:34",
+    "GioiTinh": "Nam",
+    "BoPhan": "Marketing",
+    "ChucVu": "Trưởng phòng",
+    "HopDong": "4 năm",
+    "DiaChi": "Bắc Ninh",
+    "Anh": "E:\\Ảnh\\LR XG\\z5743274193199_bef0080bfcf2317d350858f7192a6460.jpg"
+  }
+]

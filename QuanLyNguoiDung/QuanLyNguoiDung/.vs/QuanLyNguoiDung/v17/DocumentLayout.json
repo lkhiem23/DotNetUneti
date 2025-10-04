@@ -1,0 +1,306 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\DotNet_Uneti\\QuanLyNguoiDung\\QuanLyNguoiDung\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{792477B4-0843-4F22-A75E-4DA1453E69C7}|QuanLyNguoiDung\\QuanLyNguoiDung.csproj|d:\\dotnet_uneti\\quanlynguoidung\\quanlynguoidung\\quanlynguoidung\\models\\users.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{792477B4-0843-4F22-A75E-4DA1453E69C7}|QuanLyNguoiDung\\QuanLyNguoiDung.csproj|solutionrelative:quanlynguoidung\\models\\users.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{792477B4-0843-4F22-A75E-4DA1453E69C7}|QuanLyNguoiDung\\QuanLyNguoiDung.csproj|D:\\DotNet_Uneti\\QuanLyNguoiDung\\QuanLyNguoiDung\\quanlynguoidung\\views\\users\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{792477B4-0843-4F22-A75E-4DA1453E69C7}|QuanLyNguoiDung\\QuanLyNguoiDung.csproj|solutionrelative:quanlynguoidung\\views\\users\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{792477B4-0843-4F22-A75E-4DA1453E69C7}|QuanLyNguoiDung\\QuanLyNguoiDung.csproj|D:\\DotNet_Uneti\\QuanLyNguoiDung\\QuanLyNguoiDung\\quanlynguoidung\\views\\users\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{792477B4-0843-4F22-A75E-4DA1453E69C7}|QuanLyNguoiDung\\QuanLyNguoiDung.csproj|solutionrelative:quanlynguoidung\\views\\users\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{792477B4-0843-4F22-A75E-4DA1453E69C7}|QuanLyNguoiDung\\QuanLyNguoiDung.csproj|D:\\DotNet_Uneti\\QuanLyNguoiDung\\QuanLyNguoiDung\\quanlynguoidung\\views\\users\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{792477B4-0843-4F22-A75E-4DA1453E69C7}|QuanLyNguoiDung\\QuanLyNguoiDung.csproj|solutionrelative:quanlynguoidung\\views\\users\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{792477B4-0843-4F22-A75E-4DA1453E69C7}|QuanLyNguoiDung\\QuanLyNguoiDung.csproj|D:\\DotNet_Uneti\\QuanLyNguoiDung\\QuanLyNguoiDung\\quanlynguoidung\\views\\users\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{792477B4-0843-4F22-A75E-4DA1453E69C7}|QuanLyNguoiDung\\QuanLyNguoiDung.csproj|solutionrelative:quanlynguoidung\\views\\users\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{792477B4-0843-4F22-A75E-4DA1453E69C7}|QuanLyNguoiDung\\QuanLyNguoiDung.csproj|D:\\DotNet_Uneti\\QuanLyNguoiDung\\QuanLyNguoiDung\\quanlynguoidung\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{792477B4-0843-4F22-A75E-4DA1453E69C7}|QuanLyNguoiDung\\QuanLyNguoiDung.csproj|solutionrelative:quanlynguoidung\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{792477B4-0843-4F22-A75E-4DA1453E69C7}|QuanLyNguoiDung\\QuanLyNguoiDung.csproj|D:\\DotNet_Uneti\\QuanLyNguoiDung\\QuanLyNguoiDung\\quanlynguoidung\\app_start\\routeconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{792477B4-0843-4F22-A75E-4DA1453E69C7}|QuanLyNguoiDung\\QuanLyNguoiDung.csproj|solutionrelative:quanlynguoidung\\app_start\\routeconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{792477B4-0843-4F22-A75E-4DA1453E69C7}|QuanLyNguoiDung\\QuanLyNguoiDung.csproj|D:\\DotNet_Uneti\\QuanLyNguoiDung\\QuanLyNguoiDung\\quanlynguoidung\\app_start\\filterconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{792477B4-0843-4F22-A75E-4DA1453E69C7}|QuanLyNguoiDung\\QuanLyNguoiDung.csproj|solutionrelative:quanlynguoidung\\app_start\\filterconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{792477B4-0843-4F22-A75E-4DA1453E69C7}|QuanLyNguoiDung\\QuanLyNguoiDung.csproj|D:\\DotNet_Uneti\\QuanLyNguoiDung\\QuanLyNguoiDung\\quanlynguoidung\\app_start\\bundleconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{792477B4-0843-4F22-A75E-4DA1453E69C7}|QuanLyNguoiDung\\QuanLyNguoiDung.csproj|solutionrelative:quanlynguoidung\\app_start\\bundleconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{792477B4-0843-4F22-A75E-4DA1453E69C7}|QuanLyNguoiDung\\QuanLyNguoiDung.csproj|D:\\DotNet_Uneti\\QuanLyNguoiDung\\QuanLyNguoiDung\\quanlynguoidung\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{792477B4-0843-4F22-A75E-4DA1453E69C7}|QuanLyNguoiDung\\QuanLyNguoiDung.csproj|solutionrelative:quanlynguoidung\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{792477B4-0843-4F22-A75E-4DA1453E69C7}|QuanLyNguoiDung\\QuanLyNguoiDung.csproj|D:\\DotNet_Uneti\\QuanLyNguoiDung\\QuanLyNguoiDung\\quanlynguoidung\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{792477B4-0843-4F22-A75E-4DA1453E69C7}|QuanLyNguoiDung\\QuanLyNguoiDung.csproj|solutionrelative:quanlynguoidung\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{792477B4-0843-4F22-A75E-4DA1453E69C7}|QuanLyNguoiDung\\QuanLyNguoiDung.csproj|D:\\DotNet_Uneti\\QuanLyNguoiDung\\QuanLyNguoiDung\\quanlynguoidung\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{792477B4-0843-4F22-A75E-4DA1453E69C7}|QuanLyNguoiDung\\QuanLyNguoiDung.csproj|solutionrelative:quanlynguoidung\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{792477B4-0843-4F22-A75E-4DA1453E69C7}|QuanLyNguoiDung\\QuanLyNguoiDung.csproj|D:\\DotNet_Uneti\\QuanLyNguoiDung\\QuanLyNguoiDung\\quanlynguoidung\\views\\home\\contact.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{792477B4-0843-4F22-A75E-4DA1453E69C7}|QuanLyNguoiDung\\QuanLyNguoiDung.csproj|solutionrelative:quanlynguoidung\\views\\home\\contact.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{792477B4-0843-4F22-A75E-4DA1453E69C7}|QuanLyNguoiDung\\QuanLyNguoiDung.csproj|D:\\DotNet_Uneti\\QuanLyNguoiDung\\QuanLyNguoiDung\\quanlynguoidung\\views\\home\\about.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{792477B4-0843-4F22-A75E-4DA1453E69C7}|QuanLyNguoiDung\\QuanLyNguoiDung.csproj|solutionrelative:quanlynguoidung\\views\\home\\about.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{792477B4-0843-4F22-A75E-4DA1453E69C7}|QuanLyNguoiDung\\QuanLyNguoiDung.csproj|D:\\DotNet_Uneti\\QuanLyNguoiDung\\QuanLyNguoiDung\\quanlynguoidung\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{792477B4-0843-4F22-A75E-4DA1453E69C7}|QuanLyNguoiDung\\QuanLyNguoiDung.csproj|solutionrelative:quanlynguoidung\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{792477B4-0843-4F22-A75E-4DA1453E69C7}|QuanLyNguoiDung\\QuanLyNguoiDung.csproj|D:\\DotNet_Uneti\\QuanLyNguoiDung\\QuanLyNguoiDung\\quanlynguoidung\\views\\users\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{792477B4-0843-4F22-A75E-4DA1453E69C7}|QuanLyNguoiDung\\QuanLyNguoiDung.csproj|solutionrelative:quanlynguoidung\\views\\users\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{792477B4-0843-4F22-A75E-4DA1453E69C7}|QuanLyNguoiDung\\QuanLyNguoiDung.csproj|D:\\DotNet_Uneti\\QuanLyNguoiDung\\QuanLyNguoiDung\\quanlynguoidung\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{792477B4-0843-4F22-A75E-4DA1453E69C7}|QuanLyNguoiDung\\QuanLyNguoiDung.csproj|solutionrelative:quanlynguoidung\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "UsersController.cs",
+              "DocumentMoniker": "D:\\DotNet_Uneti\\QuanLyNguoiDung\\QuanLyNguoiDung\\QuanLyNguoiDung\\Controllers\\UsersController.cs",
+              "RelativeDocumentMoniker": "QuanLyNguoiDung\\Controllers\\UsersController.cs",
+              "ToolTip": "D:\\DotNet_Uneti\\QuanLyNguoiDung\\QuanLyNguoiDung\\QuanLyNguoiDung\\Controllers\\UsersController.cs",
+              "RelativeToolTip": "QuanLyNguoiDung\\Controllers\\UsersController.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAAABAAAAAHAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-31T02:04:52.53Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "D:\\DotNet_Uneti\\QuanLyNguoiDung\\QuanLyNguoiDung\\QuanLyNguoiDung\\Views\\Users\\Delete.cshtml",
+              "RelativeDocumentMoniker": "QuanLyNguoiDung\\Views\\Users\\Delete.cshtml",
+              "ToolTip": "D:\\DotNet_Uneti\\QuanLyNguoiDung\\QuanLyNguoiDung\\QuanLyNguoiDung\\Views\\Users\\Delete.cshtml",
+              "RelativeToolTip": "QuanLyNguoiDung\\Views\\Users\\Delete.cshtml",
+              "ViewState": "AQIAAC0AAAAAAAAAAAAkwEgAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-10-31T04:48:26.938Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "D:\\DotNet_Uneti\\QuanLyNguoiDung\\QuanLyNguoiDung\\QuanLyNguoiDung\\Views\\Users\\Details.cshtml",
+              "RelativeDocumentMoniker": "QuanLyNguoiDung\\Views\\Users\\Details.cshtml",
+              "ToolTip": "D:\\DotNet_Uneti\\QuanLyNguoiDung\\QuanLyNguoiDung\\QuanLyNguoiDung\\Views\\Users\\Details.cshtml",
+              "RelativeToolTip": "QuanLyNguoiDung\\Views\\Users\\Details.cshtml",
+              "ViewState": "AQIAACcAAAAAAAAAAAAkwEIAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-10-31T02:20:36.305Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "D:\\DotNet_Uneti\\QuanLyNguoiDung\\QuanLyNguoiDung\\QuanLyNguoiDung\\Views\\Users\\Edit.cshtml",
+              "RelativeDocumentMoniker": "QuanLyNguoiDung\\Views\\Users\\Edit.cshtml",
+              "ToolTip": "D:\\DotNet_Uneti\\QuanLyNguoiDung\\QuanLyNguoiDung\\QuanLyNguoiDung\\Views\\Users\\Edit.cshtml",
+              "RelativeToolTip": "QuanLyNguoiDung\\Views\\Users\\Edit.cshtml",
+              "ViewState": "AQIAAEEAAAAAAAAAAAAkwFwAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-10-31T02:39:06.625Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Users.cs",
+              "DocumentMoniker": "D:\\DotNet_Uneti\\QuanLyNguoiDung\\QuanLyNguoiDung\\QuanLyNguoiDung\\Models\\Users.cs",
+              "RelativeDocumentMoniker": "QuanLyNguoiDung\\Models\\Users.cs",
+              "ToolTip": "D:\\DotNet_Uneti\\QuanLyNguoiDung\\QuanLyNguoiDung\\QuanLyNguoiDung\\Models\\Users.cs",
+              "RelativeToolTip": "QuanLyNguoiDung\\Models\\Users.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA4AAAAtAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-31T01:59:49.75Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\DotNet_Uneti\\QuanLyNguoiDung\\QuanLyNguoiDung\\QuanLyNguoiDung\\Views\\Users\\Create.cshtml",
+              "RelativeDocumentMoniker": "QuanLyNguoiDung\\Views\\Users\\Create.cshtml",
+              "ToolTip": "D:\\DotNet_Uneti\\QuanLyNguoiDung\\QuanLyNguoiDung\\QuanLyNguoiDung\\Views\\Users\\Create.cshtml",
+              "RelativeToolTip": "QuanLyNguoiDung\\Views\\Users\\Create.cshtml",
+              "ViewState": "AQIAAEsAAAAAAAAAAAAkwGYAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-10-31T02:28:39.154Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "RouteConfig.cs",
+              "DocumentMoniker": "D:\\DotNet_Uneti\\QuanLyNguoiDung\\QuanLyNguoiDung\\QuanLyNguoiDung\\App_Start\\RouteConfig.cs",
+              "RelativeDocumentMoniker": "QuanLyNguoiDung\\App_Start\\RouteConfig.cs",
+              "ToolTip": "D:\\DotNet_Uneti\\QuanLyNguoiDung\\QuanLyNguoiDung\\QuanLyNguoiDung\\App_Start\\RouteConfig.cs",
+              "RelativeToolTip": "QuanLyNguoiDung\\App_Start\\RouteConfig.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-31T05:10:57.198Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "FilterConfig.cs",
+              "DocumentMoniker": "D:\\DotNet_Uneti\\QuanLyNguoiDung\\QuanLyNguoiDung\\QuanLyNguoiDung\\App_Start\\FilterConfig.cs",
+              "RelativeDocumentMoniker": "QuanLyNguoiDung\\App_Start\\FilterConfig.cs",
+              "ToolTip": "D:\\DotNet_Uneti\\QuanLyNguoiDung\\QuanLyNguoiDung\\QuanLyNguoiDung\\App_Start\\FilterConfig.cs",
+              "RelativeToolTip": "QuanLyNguoiDung\\App_Start\\FilterConfig.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-31T05:10:55.075Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "BundleConfig.cs",
+              "DocumentMoniker": "D:\\DotNet_Uneti\\QuanLyNguoiDung\\QuanLyNguoiDung\\QuanLyNguoiDung\\App_Start\\BundleConfig.cs",
+              "RelativeDocumentMoniker": "QuanLyNguoiDung\\App_Start\\BundleConfig.cs",
+              "ToolTip": "D:\\DotNet_Uneti\\QuanLyNguoiDung\\QuanLyNguoiDung\\QuanLyNguoiDung\\App_Start\\BundleConfig.cs",
+              "RelativeToolTip": "QuanLyNguoiDung\\App_Start\\BundleConfig.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-31T05:10:52.9Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\DotNet_Uneti\\QuanLyNguoiDung\\QuanLyNguoiDung\\QuanLyNguoiDung\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "QuanLyNguoiDung\\Views\\Home\\Index.cshtml",
+              "ToolTip": "D:\\DotNet_Uneti\\QuanLyNguoiDung\\QuanLyNguoiDung\\QuanLyNguoiDung\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "QuanLyNguoiDung\\Views\\Home\\Index.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-10-31T05:05:44.659Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Contact.cshtml",
+              "DocumentMoniker": "D:\\DotNet_Uneti\\QuanLyNguoiDung\\QuanLyNguoiDung\\QuanLyNguoiDung\\Views\\Home\\Contact.cshtml",
+              "RelativeDocumentMoniker": "QuanLyNguoiDung\\Views\\Home\\Contact.cshtml",
+              "ToolTip": "D:\\DotNet_Uneti\\QuanLyNguoiDung\\QuanLyNguoiDung\\QuanLyNguoiDung\\Views\\Home\\Contact.cshtml",
+              "RelativeToolTip": "QuanLyNguoiDung\\Views\\Home\\Contact.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-10-31T05:05:43.919Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\DotNet_Uneti\\QuanLyNguoiDung\\QuanLyNguoiDung\\QuanLyNguoiDung\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "QuanLyNguoiDung\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\DotNet_Uneti\\QuanLyNguoiDung\\QuanLyNguoiDung\\QuanLyNguoiDung\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "QuanLyNguoiDung\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAwAAAArAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-10-31T05:02:32.859Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "D:\\DotNet_Uneti\\QuanLyNguoiDung\\QuanLyNguoiDung\\QuanLyNguoiDung\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "QuanLyNguoiDung\\Views\\_ViewStart.cshtml",
+              "ToolTip": "D:\\DotNet_Uneti\\QuanLyNguoiDung\\QuanLyNguoiDung\\QuanLyNguoiDung\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "QuanLyNguoiDung\\Views\\_ViewStart.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-10-31T05:05:38.769Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "About.cshtml",
+              "DocumentMoniker": "D:\\DotNet_Uneti\\QuanLyNguoiDung\\QuanLyNguoiDung\\QuanLyNguoiDung\\Views\\Home\\About.cshtml",
+              "RelativeDocumentMoniker": "QuanLyNguoiDung\\Views\\Home\\About.cshtml",
+              "ToolTip": "D:\\DotNet_Uneti\\QuanLyNguoiDung\\QuanLyNguoiDung\\QuanLyNguoiDung\\Views\\Home\\About.cshtml",
+              "RelativeToolTip": "QuanLyNguoiDung\\Views\\Home\\About.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-10-31T05:05:45.536Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Error.cshtml",
+              "DocumentMoniker": "D:\\DotNet_Uneti\\QuanLyNguoiDung\\QuanLyNguoiDung\\QuanLyNguoiDung\\Views\\Shared\\Error.cshtml",
+              "RelativeDocumentMoniker": "QuanLyNguoiDung\\Views\\Shared\\Error.cshtml",
+              "ToolTip": "D:\\DotNet_Uneti\\QuanLyNguoiDung\\QuanLyNguoiDung\\QuanLyNguoiDung\\Views\\Shared\\Error.cshtml",
+              "RelativeToolTip": "QuanLyNguoiDung\\Views\\Shared\\Error.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-10-31T05:05:42.982Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\DotNet_Uneti\\QuanLyNguoiDung\\QuanLyNguoiDung\\QuanLyNguoiDung\\Views\\Users\\Index.cshtml",
+              "RelativeDocumentMoniker": "QuanLyNguoiDung\\Views\\Users\\Index.cshtml",
+              "ToolTip": "D:\\DotNet_Uneti\\QuanLyNguoiDung\\QuanLyNguoiDung\\QuanLyNguoiDung\\Views\\Users\\Index.cshtml",
+              "RelativeToolTip": "QuanLyNguoiDung\\Views\\Users\\Index.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-10-31T02:13:23.288Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "D:\\DotNet_Uneti\\QuanLyNguoiDung\\QuanLyNguoiDung\\QuanLyNguoiDung\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "QuanLyNguoiDung\\Controllers\\HomeController.cs",
+              "ToolTip": "D:\\DotNet_Uneti\\QuanLyNguoiDung\\QuanLyNguoiDung\\QuanLyNguoiDung\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "QuanLyNguoiDung\\Controllers\\HomeController.cs",
+              "ViewState": "AQIAAB0AAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-31T05:02:14.891Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

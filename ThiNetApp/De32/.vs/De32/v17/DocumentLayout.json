@@ -1,0 +1,218 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\ThiNetApp\\De32\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5933C846-36EC-4C29-BED2-AE6A45B895FF}|De32\\De32.csproj|d:\\thinetapp\\de32\\de32\\views\\saches\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5933C846-36EC-4C29-BED2-AE6A45B895FF}|De32\\De32.csproj|solutionrelative:de32\\views\\saches\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5933C846-36EC-4C29-BED2-AE6A45B895FF}|De32\\De32.csproj|d:\\thinetapp\\de32\\de32\\views\\hoadonbans\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5933C846-36EC-4C29-BED2-AE6A45B895FF}|De32\\De32.csproj|solutionrelative:de32\\views\\hoadonbans\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5933C846-36EC-4C29-BED2-AE6A45B895FF}|De32\\De32.csproj|d:\\thinetapp\\de32\\de32\\controllers\\sachescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5933C846-36EC-4C29-BED2-AE6A45B895FF}|De32\\De32.csproj|solutionrelative:de32\\controllers\\sachescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5933C846-36EC-4C29-BED2-AE6A45B895FF}|De32\\De32.csproj|d:\\thinetapp\\de32\\de32\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5933C846-36EC-4C29-BED2-AE6A45B895FF}|De32\\De32.csproj|solutionrelative:de32\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5933C846-36EC-4C29-BED2-AE6A45B895FF}|De32\\De32.csproj|d:\\thinetapp\\de32\\de32\\controllers\\hoadonbanscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5933C846-36EC-4C29-BED2-AE6A45B895FF}|De32\\De32.csproj|solutionrelative:de32\\controllers\\hoadonbanscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5933C846-36EC-4C29-BED2-AE6A45B895FF}|De32\\De32.csproj|d:\\thinetapp\\de32\\de32\\controllers\\khachhangscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5933C846-36EC-4C29-BED2-AE6A45B895FF}|De32\\De32.csproj|solutionrelative:de32\\controllers\\khachhangscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5933C846-36EC-4C29-BED2-AE6A45B895FF}|De32\\De32.csproj|d:\\thinetapp\\de32\\de32\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5933C846-36EC-4C29-BED2-AE6A45B895FF}|De32\\De32.csproj|solutionrelative:de32\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5933C846-36EC-4C29-BED2-AE6A45B895FF}|De32\\De32.csproj|d:\\thinetapp\\de32\\de32\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5933C846-36EC-4C29-BED2-AE6A45B895FF}|De32\\De32.csproj|solutionrelative:de32\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5933C846-36EC-4C29-BED2-AE6A45B895FF}|De32\\De32.csproj|d:\\thinetapp\\de32\\de32\\models\\sach.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5933C846-36EC-4C29-BED2-AE6A45B895FF}|De32\\De32.csproj|solutionrelative:de32\\models\\sach.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5933C846-36EC-4C29-BED2-AE6A45B895FF}|De32\\De32.csproj|d:\\thinetapp\\de32\\de32\\models\\hoadonban.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5933C846-36EC-4C29-BED2-AE6A45B895FF}|De32\\De32.csproj|solutionrelative:de32\\models\\hoadonban.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5933C846-36EC-4C29-BED2-AE6A45B895FF}|De32\\De32.csproj|d:\\thinetapp\\de32\\de32\\models\\model1.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|",
+      "RelativeMoniker": "D:0:0:{5933C846-36EC-4C29-BED2-AE6A45B895FF}|De32\\De32.csproj|solutionrelative:de32\\models\\model1.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\ThiNetApp\\De32\\De32\\Views\\Saches\\Create.cshtml",
+              "RelativeDocumentMoniker": "De32\\Views\\Saches\\Create.cshtml",
+              "ToolTip": "D:\\ThiNetApp\\De32\\De32\\Views\\Saches\\Create.cshtml",
+              "RelativeToolTip": "De32\\Views\\Saches\\Create.cshtml",
+              "ViewState": "AQIAAAkAAAAAAAAAAAAAAB8AAAAOAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-12-11T22:47:51.722Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\ThiNetApp\\De32\\De32\\Views\\HoaDonBans\\Create.cshtml",
+              "RelativeDocumentMoniker": "De32\\Views\\HoaDonBans\\Create.cshtml",
+              "ToolTip": "D:\\ThiNetApp\\De32\\De32\\Views\\HoaDonBans\\Create.cshtml",
+              "RelativeToolTip": "De32\\Views\\HoaDonBans\\Create.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-12-11T22:47:29.883Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "HoaDonBansController.cs",
+              "DocumentMoniker": "D:\\ThiNetApp\\De32\\De32\\Controllers\\HoaDonBansController.cs",
+              "RelativeDocumentMoniker": "De32\\Controllers\\HoaDonBansController.cs",
+              "ToolTip": "D:\\ThiNetApp\\De32\\De32\\Controllers\\HoaDonBansController.cs",
+              "RelativeToolTip": "De32\\Controllers\\HoaDonBansController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-11T22:41:55.217Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "KhachHangsController.cs",
+              "DocumentMoniker": "D:\\ThiNetApp\\De32\\De32\\Controllers\\KhachHangsController.cs",
+              "RelativeDocumentMoniker": "De32\\Controllers\\KhachHangsController.cs",
+              "ToolTip": "D:\\ThiNetApp\\De32\\De32\\Controllers\\KhachHangsController.cs",
+              "RelativeToolTip": "De32\\Controllers\\KhachHangsController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-11T22:41:39.014Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "SachesController.cs",
+              "DocumentMoniker": "D:\\ThiNetApp\\De32\\De32\\Controllers\\SachesController.cs",
+              "RelativeDocumentMoniker": "De32\\Controllers\\SachesController.cs",
+              "ToolTip": "D:\\ThiNetApp\\De32\\De32\\Controllers\\SachesController.cs*",
+              "RelativeToolTip": "De32\\Controllers\\SachesController.cs*",
+              "ViewState": "AQIAACQAAAAAAAAAAAAiwDsAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-11T22:41:14.485Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\ThiNetApp\\De32\\De32\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "De32\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\ThiNetApp\\De32\\De32\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "De32\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAsAAAAfAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-12-11T21:21:16.664Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "D:\\ThiNetApp\\De32\\De32\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "De32\\Views\\_ViewStart.cshtml",
+              "ToolTip": "D:\\ThiNetApp\\De32\\De32\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "De32\\Views\\_ViewStart.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-12-11T21:20:45.415Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\ThiNetApp\\De32\\De32\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "De32\\Views\\Home\\Index.cshtml",
+              "ToolTip": "D:\\ThiNetApp\\De32\\De32\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "De32\\Views\\Home\\Index.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-12-11T21:20:39.403Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Sach.cs",
+              "DocumentMoniker": "D:\\ThiNetApp\\De32\\De32\\Models\\Sach.cs",
+              "RelativeDocumentMoniker": "De32\\Models\\Sach.cs",
+              "ToolTip": "D:\\ThiNetApp\\De32\\De32\\Models\\Sach.cs",
+              "RelativeToolTip": "De32\\Models\\Sach.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAAAAABcAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-11T21:16:55.869Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "HoaDonBan.cs",
+              "DocumentMoniker": "D:\\ThiNetApp\\De32\\De32\\Models\\HoaDonBan.cs",
+              "RelativeDocumentMoniker": "De32\\Models\\HoaDonBan.cs",
+              "ToolTip": "D:\\ThiNetApp\\De32\\De32\\Models\\HoaDonBan.cs",
+              "RelativeToolTip": "De32\\Models\\HoaDonBan.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA8AAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-11T21:16:21.656Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Model1.edmx [Diagram1]",
+              "DocumentMoniker": "D:\\ThiNetApp\\De32\\De32\\Models\\Model1.edmx",
+              "RelativeDocumentMoniker": "De32\\Models\\Model1.edmx",
+              "ToolTip": "D:\\ThiNetApp\\De32\\De32\\Models\\Model1.edmx [Diagram1]",
+              "RelativeToolTip": "De32\\Models\\Model1.edmx [Diagram1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001116|",
+              "WhenOpened": "2024-12-11T21:15:36.9Z",
+              "EditorCaption": " [Diagram1]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

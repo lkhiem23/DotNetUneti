@@ -1,0 +1,262 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\DotNet_Uneti\\LeHoaiKhiem_21103100327_DHTI15A5HN\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F074A853-551D-4CB3-A3FC-22DD573CE0B8}|LeHoaiKhiem_21103100327_DHTI15A5HN\\LeHoaiKhiem_21103100327_DHTI15A5HN.csproj|d:\\dotnet_uneti\\lehoaikhiem_21103100327_dhti15a5hn\\lehoaikhiem_21103100327_dhti15a5hn\\controllers\\hellocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F074A853-551D-4CB3-A3FC-22DD573CE0B8}|LeHoaiKhiem_21103100327_DHTI15A5HN\\LeHoaiKhiem_21103100327_DHTI15A5HN.csproj|solutionrelative:lehoaikhiem_21103100327_dhti15a5hn\\controllers\\hellocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F074A853-551D-4CB3-A3FC-22DD573CE0B8}|LeHoaiKhiem_21103100327_DHTI15A5HN\\LeHoaiKhiem_21103100327_DHTI15A5HN.csproj|d:\\dotnet_uneti\\lehoaikhiem_21103100327_dhti15a5hn\\lehoaikhiem_21103100327_dhti15a5hn\\app_start\\filterconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F074A853-551D-4CB3-A3FC-22DD573CE0B8}|LeHoaiKhiem_21103100327_DHTI15A5HN\\LeHoaiKhiem_21103100327_DHTI15A5HN.csproj|solutionrelative:lehoaikhiem_21103100327_dhti15a5hn\\app_start\\filterconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F074A853-551D-4CB3-A3FC-22DD573CE0B8}|LeHoaiKhiem_21103100327_DHTI15A5HN\\LeHoaiKhiem_21103100327_DHTI15A5HN.csproj|d:\\dotnet_uneti\\lehoaikhiem_21103100327_dhti15a5hn\\lehoaikhiem_21103100327_dhti15a5hn\\app_start\\routeconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F074A853-551D-4CB3-A3FC-22DD573CE0B8}|LeHoaiKhiem_21103100327_DHTI15A5HN\\LeHoaiKhiem_21103100327_DHTI15A5HN.csproj|solutionrelative:lehoaikhiem_21103100327_dhti15a5hn\\app_start\\routeconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F074A853-551D-4CB3-A3FC-22DD573CE0B8}|LeHoaiKhiem_21103100327_DHTI15A5HN\\LeHoaiKhiem_21103100327_DHTI15A5HN.csproj|d:\\dotnet_uneti\\lehoaikhiem_21103100327_dhti15a5hn\\lehoaikhiem_21103100327_dhti15a5hn\\views\\home\\about.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F074A853-551D-4CB3-A3FC-22DD573CE0B8}|LeHoaiKhiem_21103100327_DHTI15A5HN\\LeHoaiKhiem_21103100327_DHTI15A5HN.csproj|solutionrelative:lehoaikhiem_21103100327_dhti15a5hn\\views\\home\\about.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F074A853-551D-4CB3-A3FC-22DD573CE0B8}|LeHoaiKhiem_21103100327_DHTI15A5HN\\LeHoaiKhiem_21103100327_DHTI15A5HN.csproj|d:\\dotnet_uneti\\lehoaikhiem_21103100327_dhti15a5hn\\lehoaikhiem_21103100327_dhti15a5hn\\views\\home\\contact.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F074A853-551D-4CB3-A3FC-22DD573CE0B8}|LeHoaiKhiem_21103100327_DHTI15A5HN\\LeHoaiKhiem_21103100327_DHTI15A5HN.csproj|solutionrelative:lehoaikhiem_21103100327_dhti15a5hn\\views\\home\\contact.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F074A853-551D-4CB3-A3FC-22DD573CE0B8}|LeHoaiKhiem_21103100327_DHTI15A5HN\\LeHoaiKhiem_21103100327_DHTI15A5HN.csproj|d:\\dotnet_uneti\\lehoaikhiem_21103100327_dhti15a5hn\\lehoaikhiem_21103100327_dhti15a5hn\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F074A853-551D-4CB3-A3FC-22DD573CE0B8}|LeHoaiKhiem_21103100327_DHTI15A5HN\\LeHoaiKhiem_21103100327_DHTI15A5HN.csproj|solutionrelative:lehoaikhiem_21103100327_dhti15a5hn\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F074A853-551D-4CB3-A3FC-22DD573CE0B8}|LeHoaiKhiem_21103100327_DHTI15A5HN\\LeHoaiKhiem_21103100327_DHTI15A5HN.csproj|d:\\dotnet_uneti\\lehoaikhiem_21103100327_dhti15a5hn\\lehoaikhiem_21103100327_dhti15a5hn\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F074A853-551D-4CB3-A3FC-22DD573CE0B8}|LeHoaiKhiem_21103100327_DHTI15A5HN\\LeHoaiKhiem_21103100327_DHTI15A5HN.csproj|solutionrelative:lehoaikhiem_21103100327_dhti15a5hn\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F074A853-551D-4CB3-A3FC-22DD573CE0B8}|LeHoaiKhiem_21103100327_DHTI15A5HN\\LeHoaiKhiem_21103100327_DHTI15A5HN.csproj|d:\\dotnet_uneti\\lehoaikhiem_21103100327_dhti15a5hn\\lehoaikhiem_21103100327_dhti15a5hn\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F074A853-551D-4CB3-A3FC-22DD573CE0B8}|LeHoaiKhiem_21103100327_DHTI15A5HN\\LeHoaiKhiem_21103100327_DHTI15A5HN.csproj|solutionrelative:lehoaikhiem_21103100327_dhti15a5hn\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F074A853-551D-4CB3-A3FC-22DD573CE0B8}|LeHoaiKhiem_21103100327_DHTI15A5HN\\LeHoaiKhiem_21103100327_DHTI15A5HN.csproj|d:\\dotnet_uneti\\lehoaikhiem_21103100327_dhti15a5hn\\lehoaikhiem_21103100327_dhti15a5hn\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F074A853-551D-4CB3-A3FC-22DD573CE0B8}|LeHoaiKhiem_21103100327_DHTI15A5HN\\LeHoaiKhiem_21103100327_DHTI15A5HN.csproj|solutionrelative:lehoaikhiem_21103100327_dhti15a5hn\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F074A853-551D-4CB3-A3FC-22DD573CE0B8}|LeHoaiKhiem_21103100327_DHTI15A5HN\\LeHoaiKhiem_21103100327_DHTI15A5HN.csproj|d:\\dotnet_uneti\\lehoaikhiem_21103100327_dhti15a5hn\\lehoaikhiem_21103100327_dhti15a5hn\\app_start\\bundleconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F074A853-551D-4CB3-A3FC-22DD573CE0B8}|LeHoaiKhiem_21103100327_DHTI15A5HN\\LeHoaiKhiem_21103100327_DHTI15A5HN.csproj|solutionrelative:lehoaikhiem_21103100327_dhti15a5hn\\app_start\\bundleconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F074A853-551D-4CB3-A3FC-22DD573CE0B8}|LeHoaiKhiem_21103100327_DHTI15A5HN\\LeHoaiKhiem_21103100327_DHTI15A5HN.csproj|d:\\dotnet_uneti\\lehoaikhiem_21103100327_dhti15a5hn\\lehoaikhiem_21103100327_dhti15a5hn\\packages.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{F074A853-551D-4CB3-A3FC-22DD573CE0B8}|LeHoaiKhiem_21103100327_DHTI15A5HN\\LeHoaiKhiem_21103100327_DHTI15A5HN.csproj|solutionrelative:lehoaikhiem_21103100327_dhti15a5hn\\packages.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F074A853-551D-4CB3-A3FC-22DD573CE0B8}|LeHoaiKhiem_21103100327_DHTI15A5HN\\LeHoaiKhiem_21103100327_DHTI15A5HN.csproj|d:\\dotnet_uneti\\lehoaikhiem_21103100327_dhti15a5hn\\lehoaikhiem_21103100327_dhti15a5hn\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{F074A853-551D-4CB3-A3FC-22DD573CE0B8}|LeHoaiKhiem_21103100327_DHTI15A5HN\\LeHoaiKhiem_21103100327_DHTI15A5HN.csproj|solutionrelative:lehoaikhiem_21103100327_dhti15a5hn\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F074A853-551D-4CB3-A3FC-22DD573CE0B8}|LeHoaiKhiem_21103100327_DHTI15A5HN\\LeHoaiKhiem_21103100327_DHTI15A5HN.csproj|d:\\dotnet_uneti\\lehoaikhiem_21103100327_dhti15a5hn\\lehoaikhiem_21103100327_dhti15a5hn\\global.asax.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F074A853-551D-4CB3-A3FC-22DD573CE0B8}|LeHoaiKhiem_21103100327_DHTI15A5HN\\LeHoaiKhiem_21103100327_DHTI15A5HN.csproj|solutionrelative:lehoaikhiem_21103100327_dhti15a5hn\\global.asax.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F074A853-551D-4CB3-A3FC-22DD573CE0B8}|LeHoaiKhiem_21103100327_DHTI15A5HN\\LeHoaiKhiem_21103100327_DHTI15A5HN.csproj|d:\\dotnet_uneti\\lehoaikhiem_21103100327_dhti15a5hn\\lehoaikhiem_21103100327_dhti15a5hn\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F074A853-551D-4CB3-A3FC-22DD573CE0B8}|LeHoaiKhiem_21103100327_DHTI15A5HN\\LeHoaiKhiem_21103100327_DHTI15A5HN.csproj|solutionrelative:lehoaikhiem_21103100327_dhti15a5hn\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "HelloController.cs",
+              "DocumentMoniker": "D:\\DotNet_Uneti\\LeHoaiKhiem_21103100327_DHTI15A5HN\\LeHoaiKhiem_21103100327_DHTI15A5HN\\Controllers\\HelloController.cs",
+              "RelativeDocumentMoniker": "LeHoaiKhiem_21103100327_DHTI15A5HN\\Controllers\\HelloController.cs",
+              "ToolTip": "D:\\DotNet_Uneti\\LeHoaiKhiem_21103100327_DHTI15A5HN\\LeHoaiKhiem_21103100327_DHTI15A5HN\\Controllers\\HelloController.cs",
+              "RelativeToolTip": "LeHoaiKhiem_21103100327_DHTI15A5HN\\Controllers\\HelloController.cs",
+              "ViewState": "AQIAACcAAAAAAAAAAAAkwEcAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-03T03:42:43.455Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\DotNet_Uneti\\LeHoaiKhiem_21103100327_DHTI15A5HN\\LeHoaiKhiem_21103100327_DHTI15A5HN\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "LeHoaiKhiem_21103100327_DHTI15A5HN\\Views\\Home\\Index.cshtml",
+              "ToolTip": "D:\\DotNet_Uneti\\LeHoaiKhiem_21103100327_DHTI15A5HN\\LeHoaiKhiem_21103100327_DHTI15A5HN\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "LeHoaiKhiem_21103100327_DHTI15A5HN\\Views\\Home\\Index.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAB4AAAAHAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-10-03T03:29:56.888Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Contact.cshtml",
+              "DocumentMoniker": "D:\\DotNet_Uneti\\LeHoaiKhiem_21103100327_DHTI15A5HN\\LeHoaiKhiem_21103100327_DHTI15A5HN\\Views\\Home\\Contact.cshtml",
+              "RelativeDocumentMoniker": "LeHoaiKhiem_21103100327_DHTI15A5HN\\Views\\Home\\Contact.cshtml",
+              "ToolTip": "D:\\DotNet_Uneti\\LeHoaiKhiem_21103100327_DHTI15A5HN\\LeHoaiKhiem_21103100327_DHTI15A5HN\\Views\\Home\\Contact.cshtml",
+              "RelativeToolTip": "LeHoaiKhiem_21103100327_DHTI15A5HN\\Views\\Home\\Contact.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABIAAAAHAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-10-03T03:29:30.323Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "About.cshtml",
+              "DocumentMoniker": "D:\\DotNet_Uneti\\LeHoaiKhiem_21103100327_DHTI15A5HN\\LeHoaiKhiem_21103100327_DHTI15A5HN\\Views\\Home\\About.cshtml",
+              "RelativeDocumentMoniker": "LeHoaiKhiem_21103100327_DHTI15A5HN\\Views\\Home\\About.cshtml",
+              "ToolTip": "D:\\DotNet_Uneti\\LeHoaiKhiem_21103100327_DHTI15A5HN\\LeHoaiKhiem_21103100327_DHTI15A5HN\\Views\\Home\\About.cshtml",
+              "RelativeToolTip": "LeHoaiKhiem_21103100327_DHTI15A5HN\\Views\\Home\\About.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAAAHAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-10-03T03:27:30.441Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\DotNet_Uneti\\LeHoaiKhiem_21103100327_DHTI15A5HN\\LeHoaiKhiem_21103100327_DHTI15A5HN\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "LeHoaiKhiem_21103100327_DHTI15A5HN\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\DotNet_Uneti\\LeHoaiKhiem_21103100327_DHTI15A5HN\\LeHoaiKhiem_21103100327_DHTI15A5HN\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "LeHoaiKhiem_21103100327_DHTI15A5HN\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAACcAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-10-03T03:21:21.375Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Error.cshtml",
+              "DocumentMoniker": "D:\\DotNet_Uneti\\LeHoaiKhiem_21103100327_DHTI15A5HN\\LeHoaiKhiem_21103100327_DHTI15A5HN\\Views\\Shared\\Error.cshtml",
+              "RelativeDocumentMoniker": "LeHoaiKhiem_21103100327_DHTI15A5HN\\Views\\Shared\\Error.cshtml",
+              "ToolTip": "D:\\DotNet_Uneti\\LeHoaiKhiem_21103100327_DHTI15A5HN\\LeHoaiKhiem_21103100327_DHTI15A5HN\\Views\\Shared\\Error.cshtml",
+              "RelativeToolTip": "LeHoaiKhiem_21103100327_DHTI15A5HN\\Views\\Shared\\Error.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-10-03T03:21:20.536Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FilterConfig.cs",
+              "DocumentMoniker": "D:\\DotNet_Uneti\\LeHoaiKhiem_21103100327_DHTI15A5HN\\LeHoaiKhiem_21103100327_DHTI15A5HN\\App_Start\\FilterConfig.cs",
+              "RelativeDocumentMoniker": "LeHoaiKhiem_21103100327_DHTI15A5HN\\App_Start\\FilterConfig.cs",
+              "ToolTip": "D:\\DotNet_Uneti\\LeHoaiKhiem_21103100327_DHTI15A5HN\\LeHoaiKhiem_21103100327_DHTI15A5HN\\App_Start\\FilterConfig.cs",
+              "RelativeToolTip": "LeHoaiKhiem_21103100327_DHTI15A5HN\\App_Start\\FilterConfig.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-03T03:10:39.852Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "D:\\DotNet_Uneti\\LeHoaiKhiem_21103100327_DHTI15A5HN\\LeHoaiKhiem_21103100327_DHTI15A5HN\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "LeHoaiKhiem_21103100327_DHTI15A5HN\\Controllers\\HomeController.cs",
+              "ToolTip": "D:\\DotNet_Uneti\\LeHoaiKhiem_21103100327_DHTI15A5HN\\LeHoaiKhiem_21103100327_DHTI15A5HN\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "LeHoaiKhiem_21103100327_DHTI15A5HN\\Controllers\\HomeController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAAAjAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-03T03:09:13.504Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "RouteConfig.cs",
+              "DocumentMoniker": "D:\\DotNet_Uneti\\LeHoaiKhiem_21103100327_DHTI15A5HN\\LeHoaiKhiem_21103100327_DHTI15A5HN\\App_Start\\RouteConfig.cs",
+              "RelativeDocumentMoniker": "LeHoaiKhiem_21103100327_DHTI15A5HN\\App_Start\\RouteConfig.cs",
+              "ToolTip": "D:\\DotNet_Uneti\\LeHoaiKhiem_21103100327_DHTI15A5HN\\LeHoaiKhiem_21103100327_DHTI15A5HN\\App_Start\\RouteConfig.cs",
+              "RelativeToolTip": "LeHoaiKhiem_21103100327_DHTI15A5HN\\App_Start\\RouteConfig.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABwAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-03T03:10:41.208Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "BundleConfig.cs",
+              "DocumentMoniker": "D:\\DotNet_Uneti\\LeHoaiKhiem_21103100327_DHTI15A5HN\\LeHoaiKhiem_21103100327_DHTI15A5HN\\App_Start\\BundleConfig.cs",
+              "RelativeDocumentMoniker": "LeHoaiKhiem_21103100327_DHTI15A5HN\\App_Start\\BundleConfig.cs",
+              "ToolTip": "D:\\DotNet_Uneti\\LeHoaiKhiem_21103100327_DHTI15A5HN\\LeHoaiKhiem_21103100327_DHTI15A5HN\\App_Start\\BundleConfig.cs",
+              "RelativeToolTip": "LeHoaiKhiem_21103100327_DHTI15A5HN\\App_Start\\BundleConfig.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-03T02:58:44.414Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "packages.config",
+              "DocumentMoniker": "D:\\DotNet_Uneti\\LeHoaiKhiem_21103100327_DHTI15A5HN\\LeHoaiKhiem_21103100327_DHTI15A5HN\\packages.config",
+              "RelativeDocumentMoniker": "LeHoaiKhiem_21103100327_DHTI15A5HN\\packages.config",
+              "ToolTip": "D:\\DotNet_Uneti\\LeHoaiKhiem_21103100327_DHTI15A5HN\\LeHoaiKhiem_21103100327_DHTI15A5HN\\packages.config",
+              "RelativeToolTip": "LeHoaiKhiem_21103100327_DHTI15A5HN\\packages.config",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2024-10-03T03:10:34.019Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Web.config",
+              "DocumentMoniker": "D:\\DotNet_Uneti\\LeHoaiKhiem_21103100327_DHTI15A5HN\\LeHoaiKhiem_21103100327_DHTI15A5HN\\Web.config",
+              "RelativeDocumentMoniker": "LeHoaiKhiem_21103100327_DHTI15A5HN\\Web.config",
+              "ToolTip": "D:\\DotNet_Uneti\\LeHoaiKhiem_21103100327_DHTI15A5HN\\LeHoaiKhiem_21103100327_DHTI15A5HN\\Web.config",
+              "RelativeToolTip": "LeHoaiKhiem_21103100327_DHTI15A5HN\\Web.config",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2024-10-03T03:10:30.977Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Global.asax.cs",
+              "DocumentMoniker": "D:\\DotNet_Uneti\\LeHoaiKhiem_21103100327_DHTI15A5HN\\LeHoaiKhiem_21103100327_DHTI15A5HN\\Global.asax.cs",
+              "RelativeDocumentMoniker": "LeHoaiKhiem_21103100327_DHTI15A5HN\\Global.asax.cs",
+              "ToolTip": "D:\\DotNet_Uneti\\LeHoaiKhiem_21103100327_DHTI15A5HN\\LeHoaiKhiem_21103100327_DHTI15A5HN\\Global.asax.cs",
+              "RelativeToolTip": "LeHoaiKhiem_21103100327_DHTI15A5HN\\Global.asax.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-03T03:10:28.296Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "D:\\DotNet_Uneti\\LeHoaiKhiem_21103100327_DHTI15A5HN\\LeHoaiKhiem_21103100327_DHTI15A5HN\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "LeHoaiKhiem_21103100327_DHTI15A5HN\\Views\\_ViewStart.cshtml",
+              "ToolTip": "D:\\DotNet_Uneti\\LeHoaiKhiem_21103100327_DHTI15A5HN\\LeHoaiKhiem_21103100327_DHTI15A5HN\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "LeHoaiKhiem_21103100327_DHTI15A5HN\\Views\\_ViewStart.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-10-03T03:10:14.67Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

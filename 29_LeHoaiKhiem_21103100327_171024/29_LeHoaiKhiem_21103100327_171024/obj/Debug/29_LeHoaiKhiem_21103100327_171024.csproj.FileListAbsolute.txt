@@ -1,0 +1,2 @@
+D:\DotNet_Uneti\29_LeHoaiKhiem_21103100327_171024\29_LeHoaiKhiem_21103100327_171024\obj\Debug\29_LeHoaiKhiem_21103100327_171024.csproj.AssemblyReference.cache
+D:\DotNet_Uneti\29_LeHoaiKhiem_21103100327_171024\29_LeHoaiKhiem_21103100327_171024\obj\Debug\29_LeHoaiKhiem_21103100327_171024.csproj.CoreCompileInputs.cache

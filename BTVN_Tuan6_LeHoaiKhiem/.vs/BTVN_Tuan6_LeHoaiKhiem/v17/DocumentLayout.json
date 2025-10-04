@@ -1,0 +1,162 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\DotNet_Uneti\\BTVN_Tuan6_NguyenVanHuong_21103100115\\BTVN_Tuan6_NguyenVanHuong_21103100115\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C1D6AFF3-A37F-4149-B670-E44A7CDD3FF8}|BTVN_Tuan6_NguyenVanHuong_21103100115\\BTVN_Tuan6_NguyenVanHuong_21103100115.csproj|d:\\dotnet_uneti\\btvn_tuan6_nguyenvanhuong_21103100115\\btvn_tuan6_nguyenvanhuong_21103100115\\btvn_tuan6_nguyenvanhuong_21103100115\\views\\sanphams\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C1D6AFF3-A37F-4149-B670-E44A7CDD3FF8}|BTVN_Tuan6_NguyenVanHuong_21103100115\\BTVN_Tuan6_NguyenVanHuong_21103100115.csproj|solutionrelative:btvn_tuan6_nguyenvanhuong_21103100115\\views\\sanphams\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1D6AFF3-A37F-4149-B670-E44A7CDD3FF8}|BTVN_Tuan6_NguyenVanHuong_21103100115\\BTVN_Tuan6_NguyenVanHuong_21103100115.csproj|d:\\dotnet_uneti\\btvn_tuan6_nguyenvanhuong_21103100115\\btvn_tuan6_nguyenvanhuong_21103100115\\btvn_tuan6_nguyenvanhuong_21103100115\\views\\banhangs\\getbestsellingproduct.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C1D6AFF3-A37F-4149-B670-E44A7CDD3FF8}|BTVN_Tuan6_NguyenVanHuong_21103100115\\BTVN_Tuan6_NguyenVanHuong_21103100115.csproj|solutionrelative:btvn_tuan6_nguyenvanhuong_21103100115\\views\\banhangs\\getbestsellingproduct.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1D6AFF3-A37F-4149-B670-E44A7CDD3FF8}|BTVN_Tuan6_NguyenVanHuong_21103100115\\BTVN_Tuan6_NguyenVanHuong_21103100115.csproj|D:\\DotNet_Uneti\\BTVN_Tuan6_NguyenVanHuong_21103100115\\BTVN_Tuan6_NguyenVanHuong_21103100115\\btvn_tuan6_nguyenvanhuong_21103100115\\controllers\\banhangscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C1D6AFF3-A37F-4149-B670-E44A7CDD3FF8}|BTVN_Tuan6_NguyenVanHuong_21103100115\\BTVN_Tuan6_NguyenVanHuong_21103100115.csproj|solutionrelative:btvn_tuan6_nguyenvanhuong_21103100115\\controllers\\banhangscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1D6AFF3-A37F-4149-B670-E44A7CDD3FF8}|BTVN_Tuan6_NguyenVanHuong_21103100115\\BTVN_Tuan6_NguyenVanHuong_21103100115.csproj|D:\\DotNet_Uneti\\BTVN_Tuan6_NguyenVanHuong_21103100115\\BTVN_Tuan6_NguyenVanHuong_21103100115\\btvn_tuan6_nguyenvanhuong_21103100115\\models\\employeebestsallingviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C1D6AFF3-A37F-4149-B670-E44A7CDD3FF8}|BTVN_Tuan6_NguyenVanHuong_21103100115\\BTVN_Tuan6_NguyenVanHuong_21103100115.csproj|solutionrelative:btvn_tuan6_nguyenvanhuong_21103100115\\models\\employeebestsallingviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1D6AFF3-A37F-4149-B670-E44A7CDD3FF8}|BTVN_Tuan6_NguyenVanHuong_21103100115\\BTVN_Tuan6_NguyenVanHuong_21103100115.csproj|D:\\DotNet_Uneti\\BTVN_Tuan6_NguyenVanHuong_21103100115\\BTVN_Tuan6_NguyenVanHuong_21103100115\\btvn_tuan6_nguyenvanhuong_21103100115\\views\\banhangs\\getsalesabovelimit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C1D6AFF3-A37F-4149-B670-E44A7CDD3FF8}|BTVN_Tuan6_NguyenVanHuong_21103100115\\BTVN_Tuan6_NguyenVanHuong_21103100115.csproj|solutionrelative:btvn_tuan6_nguyenvanhuong_21103100115\\views\\banhangs\\getsalesabovelimit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1D6AFF3-A37F-4149-B670-E44A7CDD3FF8}|BTVN_Tuan6_NguyenVanHuong_21103100115\\BTVN_Tuan6_NguyenVanHuong_21103100115.csproj|D:\\DotNet_Uneti\\BTVN_Tuan6_NguyenVanHuong_21103100115\\BTVN_Tuan6_NguyenVanHuong_21103100115\\btvn_tuan6_nguyenvanhuong_21103100115\\views\\banhangs\\searchproduct.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C1D6AFF3-A37F-4149-B670-E44A7CDD3FF8}|BTVN_Tuan6_NguyenVanHuong_21103100115\\BTVN_Tuan6_NguyenVanHuong_21103100115.csproj|solutionrelative:btvn_tuan6_nguyenvanhuong_21103100115\\views\\banhangs\\searchproduct.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1D6AFF3-A37F-4149-B670-E44A7CDD3FF8}|BTVN_Tuan6_NguyenVanHuong_21103100115\\BTVN_Tuan6_NguyenVanHuong_21103100115.csproj|D:\\DotNet_Uneti\\BTVN_Tuan6_NguyenVanHuong_21103100115\\BTVN_Tuan6_NguyenVanHuong_21103100115\\btvn_tuan6_nguyenvanhuong_21103100115\\models\\employeesalesviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C1D6AFF3-A37F-4149-B670-E44A7CDD3FF8}|BTVN_Tuan6_NguyenVanHuong_21103100115\\BTVN_Tuan6_NguyenVanHuong_21103100115.csproj|solutionrelative:btvn_tuan6_nguyenvanhuong_21103100115\\models\\employeesalesviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1D6AFF3-A37F-4149-B670-E44A7CDD3FF8}|BTVN_Tuan6_NguyenVanHuong_21103100115\\BTVN_Tuan6_NguyenVanHuong_21103100115.csproj|D:\\DotNet_Uneti\\BTVN_Tuan6_NguyenVanHuong_21103100115\\BTVN_Tuan6_NguyenVanHuong_21103100115\\btvn_tuan6_nguyenvanhuong_21103100115\\views\\banhangs\\gettotalsalesbyemployee.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C1D6AFF3-A37F-4149-B670-E44A7CDD3FF8}|BTVN_Tuan6_NguyenVanHuong_21103100115\\BTVN_Tuan6_NguyenVanHuong_21103100115.csproj|solutionrelative:btvn_tuan6_nguyenvanhuong_21103100115\\views\\banhangs\\gettotalsalesbyemployee.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\DotNet_Uneti\\BTVN_Tuan6_NguyenVanHuong_21103100115\\BTVN_Tuan6_NguyenVanHuong_21103100115\\BTVN_Tuan6_NguyenVanHuong_21103100115\\Views\\SanPhams\\Index.cshtml",
+              "RelativeDocumentMoniker": "BTVN_Tuan6_NguyenVanHuong_21103100115\\Views\\SanPhams\\Index.cshtml",
+              "ToolTip": "D:\\DotNet_Uneti\\BTVN_Tuan6_NguyenVanHuong_21103100115\\BTVN_Tuan6_NguyenVanHuong_21103100115\\BTVN_Tuan6_NguyenVanHuong_21103100115\\Views\\SanPhams\\Index.cshtml",
+              "RelativeToolTip": "BTVN_Tuan6_NguyenVanHuong_21103100115\\Views\\SanPhams\\Index.cshtml",
+              "ViewState": "AQIAAA8AAAAAAAAAAAAAABwAAAANAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-11-13T19:59:36.77Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "EmployeeBestSallingViewModel.cs",
+              "DocumentMoniker": "D:\\DotNet_Uneti\\BTVN_Tuan6_NguyenVanHuong_21103100115\\BTVN_Tuan6_NguyenVanHuong_21103100115\\BTVN_Tuan6_NguyenVanHuong_21103100115\\Models\\EmployeeBestSallingViewModel.cs",
+              "RelativeDocumentMoniker": "BTVN_Tuan6_NguyenVanHuong_21103100115\\Models\\EmployeeBestSallingViewModel.cs",
+              "ToolTip": "D:\\DotNet_Uneti\\BTVN_Tuan6_NguyenVanHuong_21103100115\\BTVN_Tuan6_NguyenVanHuong_21103100115\\BTVN_Tuan6_NguyenVanHuong_21103100115\\Models\\EmployeeBestSallingViewModel.cs",
+              "RelativeToolTip": "BTVN_Tuan6_NguyenVanHuong_21103100115\\Models\\EmployeeBestSallingViewModel.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-11T08:57:52.954Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "GetBestSellingProduct.cshtml",
+              "DocumentMoniker": "D:\\DotNet_Uneti\\BTVN_Tuan6_NguyenVanHuong_21103100115\\BTVN_Tuan6_NguyenVanHuong_21103100115\\BTVN_Tuan6_NguyenVanHuong_21103100115\\Views\\BanHangs\\GetBestSellingProduct.cshtml",
+              "RelativeDocumentMoniker": "BTVN_Tuan6_NguyenVanHuong_21103100115\\Views\\BanHangs\\GetBestSellingProduct.cshtml",
+              "ToolTip": "D:\\DotNet_Uneti\\BTVN_Tuan6_NguyenVanHuong_21103100115\\BTVN_Tuan6_NguyenVanHuong_21103100115\\BTVN_Tuan6_NguyenVanHuong_21103100115\\Views\\BanHangs\\GetBestSellingProduct.cshtml",
+              "RelativeToolTip": "BTVN_Tuan6_NguyenVanHuong_21103100115\\Views\\BanHangs\\GetBestSellingProduct.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-11-11T08:53:17.431Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "GetSalesAboveLimit.cshtml",
+              "DocumentMoniker": "D:\\DotNet_Uneti\\BTVN_Tuan6_NguyenVanHuong_21103100115\\BTVN_Tuan6_NguyenVanHuong_21103100115\\BTVN_Tuan6_NguyenVanHuong_21103100115\\Views\\BanHangs\\GetSalesAboveLimit.cshtml",
+              "RelativeDocumentMoniker": "BTVN_Tuan6_NguyenVanHuong_21103100115\\Views\\BanHangs\\GetSalesAboveLimit.cshtml",
+              "ToolTip": "D:\\DotNet_Uneti\\BTVN_Tuan6_NguyenVanHuong_21103100115\\BTVN_Tuan6_NguyenVanHuong_21103100115\\BTVN_Tuan6_NguyenVanHuong_21103100115\\Views\\BanHangs\\GetSalesAboveLimit.cshtml",
+              "RelativeToolTip": "BTVN_Tuan6_NguyenVanHuong_21103100115\\Views\\BanHangs\\GetSalesAboveLimit.cshtml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-11-11T08:47:30.317Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "SearchProduct.cshtml",
+              "DocumentMoniker": "D:\\DotNet_Uneti\\BTVN_Tuan6_NguyenVanHuong_21103100115\\BTVN_Tuan6_NguyenVanHuong_21103100115\\BTVN_Tuan6_NguyenVanHuong_21103100115\\Views\\BanHangs\\SearchProduct.cshtml",
+              "RelativeDocumentMoniker": "BTVN_Tuan6_NguyenVanHuong_21103100115\\Views\\BanHangs\\SearchProduct.cshtml",
+              "ToolTip": "D:\\DotNet_Uneti\\BTVN_Tuan6_NguyenVanHuong_21103100115\\BTVN_Tuan6_NguyenVanHuong_21103100115\\BTVN_Tuan6_NguyenVanHuong_21103100115\\Views\\BanHangs\\SearchProduct.cshtml",
+              "RelativeToolTip": "BTVN_Tuan6_NguyenVanHuong_21103100115\\Views\\BanHangs\\SearchProduct.cshtml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-11-11T08:45:06.994Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "EmployeeSalesViewModel.cs",
+              "DocumentMoniker": "D:\\DotNet_Uneti\\BTVN_Tuan6_NguyenVanHuong_21103100115\\BTVN_Tuan6_NguyenVanHuong_21103100115\\BTVN_Tuan6_NguyenVanHuong_21103100115\\Models\\EmployeeSalesViewModel.cs",
+              "RelativeDocumentMoniker": "BTVN_Tuan6_NguyenVanHuong_21103100115\\Models\\EmployeeSalesViewModel.cs",
+              "ToolTip": "D:\\DotNet_Uneti\\BTVN_Tuan6_NguyenVanHuong_21103100115\\BTVN_Tuan6_NguyenVanHuong_21103100115\\BTVN_Tuan6_NguyenVanHuong_21103100115\\Models\\EmployeeSalesViewModel.cs",
+              "RelativeToolTip": "BTVN_Tuan6_NguyenVanHuong_21103100115\\Models\\EmployeeSalesViewModel.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-11T08:43:02.447Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "BanHangsController.cs",
+              "DocumentMoniker": "D:\\DotNet_Uneti\\BTVN_Tuan6_NguyenVanHuong_21103100115\\BTVN_Tuan6_NguyenVanHuong_21103100115\\BTVN_Tuan6_NguyenVanHuong_21103100115\\Controllers\\BanHangsController.cs",
+              "RelativeDocumentMoniker": "BTVN_Tuan6_NguyenVanHuong_21103100115\\Controllers\\BanHangsController.cs",
+              "ToolTip": "D:\\DotNet_Uneti\\BTVN_Tuan6_NguyenVanHuong_21103100115\\BTVN_Tuan6_NguyenVanHuong_21103100115\\BTVN_Tuan6_NguyenVanHuong_21103100115\\Controllers\\BanHangsController.cs",
+              "RelativeToolTip": "BTVN_Tuan6_NguyenVanHuong_21103100115\\Controllers\\BanHangsController.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-07T15:00:02.124Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "GetTotalSalesByEmployee.cshtml",
+              "DocumentMoniker": "D:\\DotNet_Uneti\\BTVN_Tuan6_NguyenVanHuong_21103100115\\BTVN_Tuan6_NguyenVanHuong_21103100115\\BTVN_Tuan6_NguyenVanHuong_21103100115\\Views\\BanHangs\\GetTotalSalesByEmployee.cshtml",
+              "RelativeDocumentMoniker": "BTVN_Tuan6_NguyenVanHuong_21103100115\\Views\\BanHangs\\GetTotalSalesByEmployee.cshtml",
+              "ToolTip": "D:\\DotNet_Uneti\\BTVN_Tuan6_NguyenVanHuong_21103100115\\BTVN_Tuan6_NguyenVanHuong_21103100115\\BTVN_Tuan6_NguyenVanHuong_21103100115\\Views\\BanHangs\\GetTotalSalesByEmployee.cshtml",
+              "RelativeToolTip": "BTVN_Tuan6_NguyenVanHuong_21103100115\\Views\\BanHangs\\GetTotalSalesByEmployee.cshtml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-11-11T08:39:13.499Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

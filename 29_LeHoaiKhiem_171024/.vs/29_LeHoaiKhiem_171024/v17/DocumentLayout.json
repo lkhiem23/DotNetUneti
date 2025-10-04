@@ -1,0 +1,79 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\DotNet_Uneti\\29_LeHoaiKhiem_171024\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{99A287F6-F6F2-4EDE-8D63-0E4970ABDF5B}|29_LeHoaiKhiem_171024\\29_LeHoaiKhiem_171024.csproj|d:\\dotnet_uneti\\29_lehoaikhiem_171024\\29_lehoaikhiem_171024\\controllers\\giaibaitoancontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{99A287F6-F6F2-4EDE-8D63-0E4970ABDF5B}|29_LeHoaiKhiem_171024\\29_LeHoaiKhiem_171024.csproj|solutionrelative:29_lehoaikhiem_171024\\controllers\\giaibaitoancontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99A287F6-F6F2-4EDE-8D63-0E4970ABDF5B}|29_LeHoaiKhiem_171024\\29_LeHoaiKhiem_171024.csproj|d:\\dotnet_uneti\\29_lehoaikhiem_171024\\29_lehoaikhiem_171024\\views\\giaibaitoan\\truyen1doituong.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{99A287F6-F6F2-4EDE-8D63-0E4970ABDF5B}|29_LeHoaiKhiem_171024\\29_LeHoaiKhiem_171024.csproj|solutionrelative:29_lehoaikhiem_171024\\views\\giaibaitoan\\truyen1doituong.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99A287F6-F6F2-4EDE-8D63-0E4970ABDF5B}|29_LeHoaiKhiem_171024\\29_LeHoaiKhiem_171024.csproj|d:\\dotnet_uneti\\29_lehoaikhiem_171024\\29_lehoaikhiem_171024\\models\\users.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{99A287F6-F6F2-4EDE-8D63-0E4970ABDF5B}|29_LeHoaiKhiem_171024\\29_LeHoaiKhiem_171024.csproj|solutionrelative:29_lehoaikhiem_171024\\models\\users.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Truyen1DoiTuong.cshtml",
+              "DocumentMoniker": "D:\\DotNet_Uneti\\29_LeHoaiKhiem_171024\\29_LeHoaiKhiem_171024\\Views\\GiaiBaiToan\\Truyen1DoiTuong.cshtml",
+              "RelativeDocumentMoniker": "29_LeHoaiKhiem_171024\\Views\\GiaiBaiToan\\Truyen1DoiTuong.cshtml",
+              "ToolTip": "D:\\DotNet_Uneti\\29_LeHoaiKhiem_171024\\29_LeHoaiKhiem_171024\\Views\\GiaiBaiToan\\Truyen1DoiTuong.cshtml",
+              "RelativeToolTip": "29_LeHoaiKhiem_171024\\Views\\GiaiBaiToan\\Truyen1DoiTuong.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAcAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-10-17T04:56:30.957Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Users.cs",
+              "DocumentMoniker": "D:\\DotNet_Uneti\\29_LeHoaiKhiem_171024\\29_LeHoaiKhiem_171024\\Models\\Users.cs",
+              "RelativeDocumentMoniker": "29_LeHoaiKhiem_171024\\Models\\Users.cs",
+              "ToolTip": "D:\\DotNet_Uneti\\29_LeHoaiKhiem_171024\\29_LeHoaiKhiem_171024\\Models\\Users.cs",
+              "RelativeToolTip": "29_LeHoaiKhiem_171024\\Models\\Users.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAAAoAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-17T04:55:44.469Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "GiaiBaiToanController.cs",
+              "DocumentMoniker": "D:\\DotNet_Uneti\\29_LeHoaiKhiem_171024\\29_LeHoaiKhiem_171024\\Controllers\\GiaiBaiToanController.cs",
+              "RelativeDocumentMoniker": "29_LeHoaiKhiem_171024\\Controllers\\GiaiBaiToanController.cs",
+              "ToolTip": "D:\\DotNet_Uneti\\29_LeHoaiKhiem_171024\\29_LeHoaiKhiem_171024\\Controllers\\GiaiBaiToanController.cs",
+              "RelativeToolTip": "29_LeHoaiKhiem_171024\\Controllers\\GiaiBaiToanController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABAAAAAjAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-17T04:55:05.427Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
